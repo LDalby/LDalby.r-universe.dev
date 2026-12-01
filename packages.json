@@ -1,22 +1,3 @@
 [
-    {
-        "package": "dmir",
-        "url": "https://gitlab.au.dk/ecos/tools/r-pkgs/dmir"
-    },
-    {
-        "package": "camalienr",
-        "url": "https://gitlab.au.dk/ecos/biodiversa/camalien/camalienr"
-    },
-    {
-        "package": "naturdata",
-        "url": "https://gitlab.au.dk/ecos/tools/r-pkgs/naturdata"
-    },
-    {
-        "package": "erdatools",
-        "url": "https://gitlab.au.dk/ecos/tools/r-pkgs/erdatools"
-    },
-    {
-        "package": "ecospgr",
-        "url": "https://gitlab.au.dk/ecos/tools/r-pkgs/ecospgr"
-    }
+    
 ]
