@@ -1,2 +1,2 @@
 # LDalby.r-universe.dev
-Repo for r-universe R packages
+Pkgs internal CRAN-like repo at Ecoscience. 
